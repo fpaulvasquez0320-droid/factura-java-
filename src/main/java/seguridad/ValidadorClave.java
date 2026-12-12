@@ -1,1 +1,1 @@
-package seguridad; public class ValidadorClave { public boolean esValida(String clave, String cedula) { return clave.length() >= 12 && clave.chars().anyMatch(Character::isUpperCase) && clave.chars().anyMatch(Character::isDigit) && !clave.contains(cedula); } }
+package seguridad; public class ValidadorClave { public boolean esValida(String clave, String cedula) { if (clave == null) return false; return clave.length() >= 12 && clave.chars().anyMatch(Character::isUpperCase) && clave.chars().anyMatch(Character::isDigit) && !clave.contains(cedula); } }
