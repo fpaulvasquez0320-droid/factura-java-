@@ -1,1 +1,1 @@
-}) 
+package seguridad; public class ValidadorClave { public boolean esValida(String clave, String cedula) { return clave.length() >= 12; } }
